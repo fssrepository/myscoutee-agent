@@ -121,15 +121,15 @@ tasks with equal correctness; a shorter response alone does not prove savings.
 
 ## Package release
 
-Version `1.5.0` is published as `@fssrepository/myscoutee-agent` in GitHub
-Packages, with its tarball and SHA-256 checksum attached to the GitHub release.
+Version `1.5.1` is published as `@fssrepository/myscoutee-agent` in GitHub
+Packages. The workflow verifies the published package integrity.
 No package installation is needed to run the source checkout above.
 
 With authenticated access to `https://npm.pkg.github.com`, install the package
 and use the existing CLI directly:
 
 ```bash
-npm install @fssrepository/myscoutee-agent@1.5.0 --registry=https://npm.pkg.github.com
+npm install @fssrepository/myscoutee-agent@1.5.1 --registry=https://npm.pkg.github.com
 npx myscoutee-trust request.json --skills /path/to/myscoutee-skills
 ```
 
